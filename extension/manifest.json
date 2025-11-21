@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Toktok",
+  "version": "1.0",
+
+  "description": "Debloat tiktok cookie tracking.",
+
+  "content_scripts": [
+    {
+      "matches": ["*://www.tiktok.com/*"],
+      "js": ["index.js"]
+    }
+  ]
+}
